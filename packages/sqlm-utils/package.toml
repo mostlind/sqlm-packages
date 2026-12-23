@@ -1,0 +1,6 @@
+name = "sqlm-utils"
+git = "https://github.com/mostlind/sqlm-utils"
+description = "Reusable Postgres helpers: soft deletes, deduplication, date spines, and rolling windows."
+license = "MIT"
+dialects = ["postgres"]
+tags = ["filters", "dedupe", "dates", "windows"]
