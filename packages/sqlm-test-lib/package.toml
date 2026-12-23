@@ -1,0 +1,5 @@
+name = "sqlm-test-lib"
+git = "https://github.com/mostlind/sqlm-test-lib"
+description = "Starter test library for sqlm packages."
+license = "MIT"
+dialects = ["postgres"]
